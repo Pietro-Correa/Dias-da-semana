@@ -7,5 +7,5 @@ print (dia[4])
 print (dia[5])
 print (dia[6])
 
-opcao =int(input("Digite o numero do dia"))
-print ("Voce escolheu:", dia[opcao])
+opcao =int(input("Digite o numero do dia: "))
+print ("Voce escolheu: ", dia[opcao])
